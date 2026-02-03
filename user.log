@@ -1,0 +1,7 @@
+2026-02-03T16:41:05.959+08:00 [DEBU] set default registry using file registry as no custom registry set, path: /tmp/gsvc
+2026-02-03T16:41:05.962+08:00 [DEBU] service register: &{Head: Deployment: Namespace: Name:user Version: Endpoints:10.8.0.1:9000,10.0.0.2:9000,172.19.0.1:9000,172.17.0.1:9000,172.18.0.1:9000 Metadata:map[protocol:grpc]}
+2026-02-03T16:41:05.962+08:00 [INFO] pid[370053]: grpc server started listening on [:9000]
+Received RPC request for User ID: 100
+Received RPC request for User ID: 101
+Received RPC request for User ID: 999
+2026-02-03T16:42:48.962+08:00 [ERRO] {a073fc5000b09018e0df4d50339b60a5} /user.User/GetOne, 0.099ms, 5, "user with ID 999 not found", id:999, <nil>, -1, "", "", rpc error: code = NotFound desc = user with ID 999 not found

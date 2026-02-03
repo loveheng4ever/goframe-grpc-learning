@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+package user;
+
+option go_package = "demo/protobuf/user";
+
+// User 服务定义
+service User {
+  // GetOne 获取单个用户信息
+  rpc GetOne (GetOneRequest) returns (GetOneResponse);
+}
+
+// 请求参数
+message GetOneRequest {
+  uint32 id = 1;
+}
+
+// 响应数据
+message GetOneResponse {
+  uint32 id = 1;
+  string name = 2;
+  string role = 3;
+}

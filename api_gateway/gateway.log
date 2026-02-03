@@ -1,0 +1,7 @@
+main.go:6:2: package demo/protobuf/user is not in std (/usr/local/go/src/demo/protobuf/user)
+main.go:8:2: no required module provides package github.com/gogf/gf/contrib/rpc/grpcx/v2; to add it:
+	go get github.com/gogf/gf/contrib/rpc/grpcx/v2
+main.go:9:2: no required module provides package github.com/gogf/gf/v2/frame/g; to add it:
+	go get github.com/gogf/gf/v2/frame/g
+main.go:10:2: no required module provides package github.com/gogf/gf/v2/net/ghttp; to add it:
+	go get github.com/gogf/gf/v2/net/ghttp

@@ -1,0 +1,5 @@
+grpc:
+  name: "user"
+  address: ":9000"
+  logPath: "./log"
+  logStdout: true

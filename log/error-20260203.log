@@ -1,0 +1,1 @@
+2026-02-03T16:42:48.962+08:00 [ERRO] {a073fc5000b09018e0df4d50339b60a5} /user.User/GetOne, 0.099ms, 5, "user with ID 999 not found", id:999, <nil>, -1, "", "", rpc error: code = NotFound desc = user with ID 999 not found
